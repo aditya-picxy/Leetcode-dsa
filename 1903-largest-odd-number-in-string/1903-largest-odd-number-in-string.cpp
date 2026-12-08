@@ -5,7 +5,7 @@ public:
             if ((num[i] - '0') % 2 > 0) {
                 return num.substr(0, i + 1);
             }
-        }//test 2
+        }//test 3
         return "";
     }
 };
