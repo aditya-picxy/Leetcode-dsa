@@ -4,7 +4,7 @@ public:
         int n=num.size();
         for(int i=n-1;i>=0;i--){
             if(num[i]%2!=0){
-                return num.substr(0,i+1);
+                return num.substr(0,i+1);//counting starts from 1 so we use i+1 as i starts from 0
             }
         }
         return "";
