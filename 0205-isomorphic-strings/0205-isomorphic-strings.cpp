@@ -12,10 +12,10 @@ public:
             return false;
         }
         for (int i = 0; i < s.size(); i++) {
-            if (map1[s[i]] != 0 && map1[s[i]] != t[i]) {
+            if (map1[s[i]] != 0 && map1[s[i]] != t[i]) { //if s[i] is present in map1 and s[i] is not equal to t[i],then that means it contains different character so it fails
                 return false;
             }
-            if (map2[t[i]] != 0 && map2[t[i]] != s[i]) {
+            if (map2[t[i]] != 0 && map2[t[i]] != s[i]) { ////if t[i] is present in map2 and t[i] is not equal to t[i] 
                 return false;
             }
             map1[s[i]] = t[i];
