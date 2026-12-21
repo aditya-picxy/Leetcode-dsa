@@ -19,6 +19,7 @@ public:
 
 //- Initial approach: Check whether every character of t exists in s using find().
 // - Where I got stuck: find() checks existence, not frequency. It can repeatedly match the same occurrence.
+// eg "aab"	"abb"	my code:-true	answer :-false
 // - Observation that unlocked it: Anagrams contain identical characters with identical frequencies.
 // - Pattern: Frequency Counting / Hashing.
 // - Approach:
