@@ -22,3 +22,26 @@ public:
         return sum+=value[s[s.size()-1]];
     }
 };
+
+// Pattern: Greedy + Character-to-value mapping (Lookup table)
+
+// Approach:
+// 1. Map each Roman character to its numerical value using an array.
+// 2. Traverse the string and compare current character with the next character.
+// 3. If current value < next value, subtract current value.
+// 4. Otherwise, add current value.
+// 5. Add the last character separately.
+
+// Important:
+// - Use value[s[i]] to access the numerical value of a character.
+// - Use value[s[s.size()-1]] to access the last character's value.
+// - Loop till s.size()-1 to avoid out-of-bounds access.
+
+// Complexity:
+// Time: O(N) - Single traversal.
+// Space: O(1) - Fixed-size lookup array.
+
+// Mistakes / Learning:
+// - Initially considered vector<pair<char,int>>, but a lookup array is simpler.
+// - Don't confuse s.size()-1 (last index) with s[s.size()-1] (last character).
+// - Handle equal adjacent values using the addition case.
