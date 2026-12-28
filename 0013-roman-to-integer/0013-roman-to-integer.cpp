@@ -19,7 +19,6 @@ public:
                 sum=sum+value[s[i]];
             }
         }
-        
-        return sum+=value[s[s.size()-1]];;
+        return sum+=value[s[s.size()-1]];
     }
 };
